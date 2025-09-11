@@ -1,0 +1,63 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Imagens Conectadas</title>
+    <style>
+        /* Reseta o comportamento padrão do navegador */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Estilo básico para o corpo da página */
+        body {
+            margin: 0;
+            padding: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            height: 100vh;
+            background-color: #f0f0f0;
+        }
+
+        /* Contêiner para as imagens */
+        .container {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+        }
+
+        /* A primeira imagem, que ficará em cima */
+        .imagem1 {
+            width: 300px; /* Tamanho ajustável */
+            height: auto;
+            display: block; /* Evita espaços indesejados */
+        }
+
+        /* O contêiner que agrupa as imagens 2 e 3 */
+        .row {
+            display: flex;
+            align-items: flex-start;
+        }
+
+        /* A segunda imagem, que ficará abaixo da imagem 1 */
+        .imagem2 {
+            width: 400px;
+            height: auto;
+            display: block; /* Evita espaços indesejados */
+        }
+
+    </style>
+</head>
+<body>
+    <div class="container">
+        <img src="imagem1.jpg" alt="Imagem 1" class="imagem1">
+        <div class="row">
+            <img src="imagem2.jpg" alt="Imagem 2" class="imagem2">
+        </div>
+    </div>
+</body>
+</html>
